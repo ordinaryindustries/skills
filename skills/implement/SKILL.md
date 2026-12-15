@@ -9,4 +9,4 @@ Use the one the user gave you. If there isn't one, check the conversation and pl
 
 ## Implement it
 
-Make the changes locally on one branch, not in a worktree, so the user can test them by hand.
+Using a sub agent, make the changes locally on one branch, not in a worktree, so the user can test them by hand.
