@@ -4,14 +4,16 @@ These are the Claude Code skills I use to take a feature from a rough idea to a 
 
 ## The pipeline
 
-| Skill | What it does |
-| --- | --- |
-| `setup` | Run once per repo. Records the issue tracker (GitLab, GitHub or local files), how status is tracked, and the check command. Only you can start it. |
-| `align` | Interviews you, one question at a time with a recommended answer, until every decision is settled. |
-| `spec` | Writes the decisions, rejected options, scope and testable acceptance criteria into a spec. The spec is frozen once written. |
-| `slice` | Cuts the spec into vertical slices, each one working behavior end to end, with blocking links. You approve the cut. |
-| `build` | Runs worker agents with red/green TDD and merges finished slices into the feature branch. |
-| `review` | In a fresh session, checks the feature branch against each issue and the spec, and reports. It changes nothing. |
+| Skill           | What it does                                                                                                                                       |
+| --------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `setup`         | Run once per repo. Records the issue tracker (GitLab, GitHub or local files), how status is tracked, and the check command. Only you can start it. |
+| `align`         | Interviews you, one question at a time with a recommended answer, until every decision is settled.                                                 |
+| `to-spec`       | Writes the decisions, rejected options, scope and testable acceptance criteria into a spec. The spec is frozen once written.                       |
+| `to-tickets`    | Cuts the spec into vertical slices, each one working behavior end to end, with blocking links. You approve the cut.                                |
+| `implement`     | Implement the work described in a single issue.                                                                                                    |
+| `implement-all` | Implement the work described in multiples issues.                                                                                                  |
+| `build`         | Runs worker agents with red/green TDD and merges finished slices into the feature branch.                                                          |
+| `review`        | In a fresh session, checks the feature branch against each issue and the spec, and reports. It changes nothing.                                    |
 
 You approve twice: the ticket cut, and the merge of the feature branch into main. Agents never merge into main.
 
